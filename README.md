@@ -1,20 +1,20 @@
-# Expedition Pair
+# Land Rover Defender 110 · Icarus Blender Models
 
-I wanted the two vehicles to be easy to tell apart, even in a wide shot. Sand carries a bull bar, twin auxiliary lights and an exposed spare. Juniper has a raised intake, a roof rack and a covered spare.
+I made two versions of the Defender 110 for a short film and wanted them to be easy to tell apart in a wide shot. The white one has a bull bar, twin auxiliary lights and an exposed spare. The light blue one has a raised intake, a roof rack and a covered spare.
 
-I’ve put each one in its own Blender file with a camera, lights and a simple studio floor. You can open either file and press **F12** to render it.
+These are independent, unbranded adaptations. Each download opens in Blender with a camera, studio lights and a floor. Press **F12** to render the view below.
 
-| Sand | Juniper |
+| White | Light blue |
 | --- | --- |
-| ![Sand with a cream body, front protection bar and silver wheels](previews/Sand-front.jpg) | ![Juniper with a green body, black roof rack and raised air intake](previews/Juniper-front.jpg) |
-| ![Sand viewed from the rear with an exposed spare and two bottle carriers](previews/Sand-rear.jpg) | ![Juniper viewed from the rear with a covered spare and side ladder](previews/Juniper-rear.jpg) |
-| [Download Sand · 52 MB](https://github.com/andrewlawsonza/expedition-pair/raw/refs/heads/main/models/Sand.blend) | [Download Juniper · 50 MB](https://github.com/andrewlawsonza/expedition-pair/raw/refs/heads/main/models/Juniper.blend) |
+| ![White body with a bull bar and silver wheels](previews/White-front.jpg) | ![Light blue body with a raised air intake and black roof rack](previews/LightBlue-front.jpg) |
+| ![White model with an exposed spare and two bottle carriers](previews/White-rear.jpg) | ![Light blue model with a side ladder and a covered spare](previews/LightBlue-rear.jpg) |
+| [Download White · 52 MB](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/raw/refs/heads/main/models/White.blend) | [Download Light Blue · 50 MB](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/raw/refs/heads/main/models/LightBlue.blend) |
 
 ## Using the models
 
-I tested both files in Blender 4.5.17. They use Cycles and need no add-ons, scripts or external textures. They’re detailed models for stills and animation, with about 1.9 million faces on Sand and 1.8 million on Juniper.
+I tested both files in Blender 4.5.17. They use Cycles and need no add-ons, scripts or external textures. White has about 1.9 million faces and Light Blue has about 1.8 million.
 
-To use one in your own scene, choose **File → Append**, open the Blender file and select **Collection → Sand** or **Collection → Juniper**. That leaves the studio behind.
+To use one in your own scene, choose **File → Append**, open the Blender file and select **Collection → White** or **Collection → LightBlue**. That leaves the studio behind.
 
 | To change | Select | What to do |
 | --- | --- | --- |
