@@ -10,6 +10,16 @@ These are independent, unbranded adaptations. Each download opens in Blender wit
 | ![White model with an exposed spare and two bottle carriers](previews/White-rear.jpg) | ![Light blue model with a side ladder and a covered spare](previews/LightBlue-rear.jpg) |
 | [Download White · 52 MB](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/raw/refs/heads/main/models/White.blend) | [Download Light Blue · 50 MB](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/raw/refs/heads/main/models/LightBlue.blend) |
 
+## In motion
+
+[![Three moments from the film. A toy Defender passes under a wooden gate, two trucks race along a gravel road and the lead truck hits the water.](previews/defender-in-motion.webp)](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/releases/download/defender-film/Defender.mp4)
+
+**[Download the short film · MP4 · 61 MB](https://github.com/andrewlawsonza/land-rover-defender-110-icarus-blender/releases/download/defender-film/Defender.mp4)** · 30 seconds · 1080 × 1920 · Silent
+
+The race starts on a play mat. At 10.5 seconds, the toy wheel fills the frame and a full-size tyre takes its place. Watch the roof racks and spare wheels during the overtake to see how the two silhouettes read from a moving camera.
+
+I made the film with earlier production versions of these trucks. The White and Light Blue downloads have different paint, simplified controls and no badges. The driving animation and landscapes are part of the film only. [Film credits](CREDITS.md#short-film)
+
 ## Using the models
 
 I tested both files in Blender 4.5.17. They use Cycles and need no add-ons, scripts or external textures. White has about 1.9 million faces and Light Blue has about 1.8 million.
